@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F7F3EE">
+<title>Maison Célestine, coiffeuse à Tours</title>
+<meta name="description" content="Salon de coiffure à Tours : coupes, couleurs, balayages et coiffures de mariée.">
+<link rel="stylesheet" href="commun/base.css?v=2.0">
+<link rel="stylesheet" href="commun/panneau.css?v=2.0">
+<link rel="stylesheet" href="salon/style.css?v=2.0">
+</head>
+<body>
+
+<header class="haut">
+  <div class="cadre">
+    <a class="marque" href="#accueil" data-t="nom">Maison Célestine</a>
+    <nav aria-label="Menu principal">
+      <ul class="liens">
+        <li><a href="#prestations">La visite</a></li>
+        <li><a href="#miroirs">Les miroirs</a></li>
+        <li><a href="#nuancier">Couleurs</a></li>
+        <li><a href="#equipe">L’équipe</a></li>
+        <li><a href="#infos">Horaires</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-fort" data-action="rdv" href="#infos">Prendre rendez-vous</a>
+  </div>
+</header>
+
+<main id="accueil">
+  <section class="film" data-film="salon/film" data-jeux="p" aria-label="Une visite chez nous, en images">
+    <div class="film-scene">
+      <canvas class="film-toile" aria-hidden="true"></canvas>
+      <div class="plan plan-0 actif" data-plan="s0">
+        <picture class="plan-fixe"><img src="salon/film/s0-p-affiche.jpg" alt="Une coiffeuse souriante présente ses ciseaux"></picture>
+        <div class="plan-texte">
+          <h1 data-geant="0.13"><span>Maison</span><span> Célestine</span></h1>
+          <p data-t="textes.heroPhrase">Vos cheveux, révélés avec douceur.</p>
+          <div class="actions">
+            <a class="btn btn-fort" data-action="rdv" href="#infos">Prendre rendez-vous</a>
+            <a class="btn" href="#prestations">Composer ma visite</a>
+          </div>
+          <p class="etat" data-etat></p>
+        </div>
+      </div>
+      <div class="plan plan-1" data-plan="s1">
+        <picture class="plan-fixe"><img src="salon/film/s1-p-affiche.jpg" alt="Un shampoing au bac, au salon" loading="lazy"></picture>
+        <div class="plan-texte">
+          <h2 data-t="textes.f1Titre">Installez-vous</h2>
+          <p data-t="textes.f1Texte">La tête qui se détend au bac : votre moment commence ici.</p>
+        </div>
+      </div>
+      <div class="plan plan-2" data-plan="s2">
+        <picture class="plan-fixe"><img src="salon/film/s2-p-affiche.jpg" alt="Des longueurs blondes coupées aux ciseaux" loading="lazy"></picture>
+        <div class="plan-texte">
+          <h2 data-t="textes.f2Titre">La coupe</h2>
+          <p data-t="textes.f2Texte">Notre goût du détail, mèche après mèche.</p>
+        </div>
+      </div>
+      <div class="plan plan-3" data-plan="s3">
+        <picture class="plan-fixe"><img src="salon/film/s3-p-affiche.jpg" alt="Un brushing à la brosse ronde" loading="lazy"></picture>
+        <div class="plan-texte">
+          <h2 data-t="textes.f3Titre">Le brushing</h2>
+          <p data-t="textes.f3Texte">Du mouvement, de la lumière, et notre savoir-faire au bout des doigts.</p>
+        </div>
+      </div>
+      <div class="plan plan-4" data-plan="s4">
+        <picture class="plan-fixe"><img src="salon/film/s4-p-affiche.jpg" alt="La coiffeuse sourit à son poste" loading="lazy"></picture>
+        <div class="plan-texte">
+          <h2 data-t="textes.f4Titre">Et voilà</h2>
+          <p data-t="textes.f4Texte">Notre plus belle récompense : votre sourire dans le miroir.</p>
+          <div class="actions"><a class="btn btn-fort" href="#prestations">Composer ma visite</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="prestations">
+    <div class="cadre">
+      <h2 class="titre-section reveal" data-t="textes.prestationsTitre">Composez votre visite</h2>
+      <p class="intro reveal" data-t="textes.prestationsTexte"></p>
+      <div class="composer-grille">
+        <div class="composer-cote">
+          <div class="composer-photo" data-carte-photo></div>
+          <div class="ticket">
+            <div data-ticket aria-live="polite"></div>
+            <div class="actions">
+              <a class="btn btn-fort" data-action="rdv" href="#infos">Appeler pour réserver</a>
+              <button type="button" class="btn" data-vider>Effacer</button>
+            </div>
+          </div>
+        </div>
+        <div class="composer-carte">
+          <div data-carte></div>
+          <p class="note demo-seul">Tarifs donnés à titre d’exemple.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="miroirs" data-si="galerie">
+    <div class="cadre">
+      <h2 class="titre-section reveal" data-t="textes.galerieTitre">Sorties du salon</h2>
+      <p class="intro reveal">Touchez un miroir pour l’ouvrir.</p>
+      <div class="miroirs" data-miroirs></div>
+      <div class="suite">
+        <div class="fleches">
+          <button type="button" class="btn" data-glisser="-1" aria-label="Photos précédentes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" class="btn" data-glisser="1" aria-label="Photos suivantes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="ruban" data-ruban tabindex="0" aria-label="Autres réalisations"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section nuancier" id="nuancier" data-si="nuancier">
+    <div class="cadre nuancier-grille">
+      <div class="reveal">
+        <h2 class="titre-section" data-t="textes.nuancierTitre">Trouvez votre couleur</h2>
+        <p class="intro" data-t="textes.nuancierTexte"></p>
+        <div class="teintes" role="group" aria-label="Choisir une teinte" data-teintes></div>
+        <p class="teinte-texte" data-teinte-texte aria-live="polite"></p>
+      </div>
+      <div class="nuancier-grande reveal" data-grande></div>
+    </div>
+  </section>
+
+  <section class="section" id="equipe" data-si="equipe">
+    <div class="cadre">
+      <h2 class="titre-section reveal" data-t="textes.equipeTitre">Vos coiffeuses</h2>
+      <p class="intro reveal" data-t="textes.equipeTexte"></p>
+      <div class="equipe" data-equipe></div>
+    </div>
+  </section>
+
+  <section class="section" data-si="avis">
+    <div class="cadre">
+      <h2 class="titre-section reveal" data-t="textes.avisTitre">Elles racontent</h2>
+      <p class="demo-exemple demo-seul">Avis d’exemple, à remplacer par ceux de vos clients.</p>
+      <div class="avis" data-avis></div>
+    </div>
+  </section>
+
+  <section class="section infos-section" id="infos">
+    <div class="cadre infos">
+      <div class="reveal">
+        <h2 class="titre-section" data-t="textes.infosTitre">Horaires</h2>
+        <p class="etat" data-etat></p>
+        <p class="conges" data-si="conges.actif"><span data-t="conges.texte"></span></p>
+        <table class="horaires"><tbody data-horaires></tbody></table>
+      </div>
+      <div class="reveal">
+        <h2 class="titre-section" data-t="textes.venirTitre">Passez nous voir</h2>
+        <address class="adresse"><span data-t="contact.adresse"></span><br><span data-t="contact.cp"></span> <span data-t="ville"></span></address>
+        <p class="coord" data-si="contact.tel"><span data-t="contact.tel"></span></p>
+        <div class="actions">
+          <a class="btn btn-fort" data-action="rdv" href="#infos">Prendre rendez-vous</a>
+          <a class="btn" data-action="itineraire" href="#infos">Itinéraire</a>
+          <a class="btn" data-action="instagram" href="#infos" hidden>Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pied">
+  <div class="cadre">
+    <p class="pied-nom" data-geant="0.24" aria-hidden="true"></p>
+    <div class="pied-ligne">
+      <span class="ligne-copie">© 2026 <span data-t="nom">Maison Célestine</span></span>
+      <span class="demo-seul">Site de démonstration : commerce fictif</span>
+      <button type="button" class="lien-nu" data-mentions>Mentions légales</button>
+    </div>
+  </div>
+</footer>
+
+<nav class="barre-bas" aria-label="Actions rapides">
+  <a class="btn btn-fort" data-action="appel" href="#infos">Appeler</a>
+  <a class="btn" href="#prestations">Composer</a>
+  <a class="btn" data-action="itineraire" href="#infos">Itinéraire</a>
+</nav>
+
+<dialog class="mentions" aria-labelledby="titre-mentions">
+  <h2 id="titre-mentions">Mentions légales</h2>
+  <p><strong data-t="nom"></strong>, <span data-t="contact.adresse"></span>, <span data-t="contact.cp"></span> <span data-t="ville"></span></p>
+  <p data-si="mentions.editeur">Éditeur : <span data-t="mentions.editeur"></span></p>
+  <p data-si="mentions.siret">SIRET : <span data-t="mentions.siret"></span></p>
+  <p data-si="mentions.hebergeur">Hébergeur : <span data-t="mentions.hebergeur"></span></p>
+  <p>Ce site ne dépose aucun cookie de suivi.</p>
+  <p class="demo-seul">Démonstration : commerce, personnes, avis et tarifs fictifs. Vidéos et photos d’illustration : Pexels.</p>
+  <form method="dialog"><button class="btn">Fermer</button></form>
+</dialog>
+
+<script src="salon/donnees.js?v=2.0"></script>
+<script src="commun/moteur.js?v=2.0"></script>
+<script src="commun/panneau.js?v=2.0"></script>
+<script src="commun/pages.js?v=2.0"></script>
+<script src="commun/film.js?v=2.0"></script>
+<script src="salon/site.js?v=2.0"></script>
+</body>
+</html>

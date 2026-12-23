@@ -1,0 +1,33 @@
+DEUX SITES DE DÉMONSTRATION COIFFURE
+
+Ouvrir : double-clic sur
+  - « Ouvrir le site barbier.html »   (Comptoir Léon)
+  - « Ouvrir le salon femme.html »    (Maison Célestine)
+Rien à installer, marche sans Internet.
+
+En ligne
+  - Barbier : https://awayfn.github.io/site-demo-coiffure/barbier.html
+  - Salon femme : https://awayfn.github.io/site-demo-coiffure/salon.html
+
+Ce qu'on voit
+  - Un film fait de vraies vidéos, qui avance quand on fait défiler la page.
+  - « Composer ma visite » : on touche une prestation, la photo change et le total s'additionne.
+  - Des miroirs qui s'ouvrent sur les coupes (et, au salon femme, un choix de couleurs).
+
+Changer le site devant le commerçant :
+  - bouton rond des réglages (en bas à droite, en haut sur téléphone) : nom, couleurs, textes,
+    prix, photos des prestations et de la galerie, équipe, avis, horaires ;
+  - « Présenter » : le bouton de réglages et les mentions « démonstration » disparaissent ;
+  - pour revenir : 5 touchers rapides sur la ligne « © 2026 » tout en bas, ou taper « panneau ».
+
+Les changements restent dans le navigateur de l'appareil.
+Pour les passer sur un autre appareil : réglages > Sauvegarde > Exporter, puis Importer.
+
+À savoir
+  - Commerces, noms, avis, tarifs et numéros sont fictifs.
+  - Le film ne se change pas depuis les réglages : ses images sont dans barbier/film et salon/film.
+  - Il n'y a pas de réservation en ligne : les boutons appellent le salon.
+  - Vidéos et photos : Pexels (licence gratuite). Polices : Google Fonts (licence libre).
+  - Le bouton « Itinéraire » a besoin d'Internet.
+  - Pas encore essayé sur un vrai téléphone.
+  - Gardez les dossiers « barbier », « salon » et « commun » à côté des deux fichiers.

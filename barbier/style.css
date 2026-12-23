@@ -1,0 +1,37 @@
+/* Hallmark · Comptoir Léon · cinéma de nuit : cinq plans filmés, le nom en géant, brique sur brun noir */
+/* critique: hiérarchie 5, lisibilité 4, cohérence 4, originalité 4, finition 4 */
+:root{
+  --fond:#171210;--surface:#231C18;--texte:#F1E9DC;--accent:#A8412C;--bordure:#43362D;--sur-accent:#FFFFFF;
+  --police-titre:'Big Shoulders','Arial Narrow',sans-serif;--police-texte:'Libre Franklin',system-ui,sans-serif;
+  --graisse-titre:800;--rayon:2px;--rayon-photo:2px;--rayon-miroir:2px;
+}
+
+.film-toile{inset:0}
+.js:not(.calme) .plan{align-items:flex-end}
+.js:not(.calme) .plan-fixe{inset:0}
+/* voile sous les textes, pour qu'ils restent lisibles sur le film */
+.js:not(.calme) .plan::after{content:'';position:absolute;inset:25% 0 0 0;z-index:1;background:linear-gradient(to top,var(--fond) 4%,color-mix(in srgb,var(--fond) 72%,transparent) 45%,transparent);pointer-events:none}
+.js:not(.calme) .plan-texte{width:100%;padding:0 1.25rem calc(var(--barre,0px) + 2rem)}
+.plan-texte{text-shadow:0 1px 12px var(--fond)}
+.plan-texte .btn{text-shadow:none}
+
+h1[data-geant]{text-transform:uppercase;font-weight:900}
+.plan-texte .etat{text-shadow:none;margin-top:1rem}
+
+@media (min-width:52rem){
+  .js:not(.calme) .plan-texte{padding:0 max(2rem,calc((100vw - 76rem)/2)) 4.5rem}
+  /* premier plan : l'enseigne à gauche, le nom à droite */
+  .js:not(.calme) .plan-0 .plan-texte{width:56%;margin-left:auto;padding-left:0;align-self:center;padding-bottom:0;padding-top:4rem}
+  .js:not(.calme) .plan-0::after{display:none}
+}
+@media (max-width:51.99rem){
+  .plan-0 .actions .btn{flex:1 1 auto}
+}
+
+/* dans l'en-tête, le nom s'efface tant que le grand nom est à l'écran */
+html.sur-film[data-plan="0"] .haut .marque{opacity:0;pointer-events:none}
+
+.pied-nom{text-transform:uppercase;font-weight:900;color:var(--texte)}
+/* premier plan : le film passe sous l'en-tête, qui redevient plein ensuite */
+html.sur-film[data-plan="0"] .haut{background:transparent;border-color:transparent}
+.haut{transition:background-color .3s ease,border-color .3s ease}

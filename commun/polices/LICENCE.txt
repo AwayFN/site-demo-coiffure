@@ -1,0 +1,9 @@
+Polices utilisées par les sites, sous licence SIL Open Font License 1.1 (libre, usage commercial autorisé) :
+
+- Big Shoulders, Copyright 2019 The Big Shoulders Project Authors (https://github.com/xotypeco/big_shoulders)
+- Libre Franklin, Copyright 2020 The Libre Franklin Project Authors (https://github.com/googlefonts/Libre-Franklin)
+- Gloock, Copyright 2022 The Gloock Project Authors (https://github.com/duartp/gloock)
+- Figtree, Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
+
+Texte de la licence : https://openfontlicense.org
+Fichiers fournis par Google Fonts (partie « latin »).

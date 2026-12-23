@@ -1,0 +1,34 @@
+/* Hallmark · panneau de réglages, couleurs neutres pour ne pas se confondre avec le site */
+:root{--p-fond:#FFFFFF;--p-texte:#191919;--p-trait:#D6D6D6;--p-doux:#F1F1F1}
+.p-ouvrir{position:fixed;right:.9rem;bottom:calc(var(--barre,0px) + .9rem);z-index:60;width:3rem;height:3rem;border-radius:50%;border:1px solid var(--p-trait);background:var(--p-fond);color:var(--p-texte);display:grid;place-items:center;cursor:pointer}
+.presentation .p-ouvrir,.presentation .demo-seul{display:none!important}
+.panneau{position:fixed;z-index:70;inset:0 0 0 auto;width:min(100%,25rem);display:flex;flex-direction:column;background:var(--p-fond);color:var(--p-texte);border-left:1px solid var(--p-trait);font:400 .95rem/1.5 system-ui,sans-serif}
+.panneau[hidden]{display:none}
+.p-tete{display:flex;align-items:center;gap:.5rem;padding:.75rem 1rem;border-bottom:1px solid var(--p-trait)}
+.p-tete strong{margin-right:auto;font-size:1.1rem}
+.p-onglets{display:flex;flex-wrap:wrap;gap:.25rem;padding:.6rem .75rem;border-bottom:1px solid var(--p-trait)}
+.p-onglets button{border:0;background:transparent;color:var(--p-texte);padding:.55rem .65rem;min-height:2.5rem;border-radius:4px;font:inherit;cursor:pointer}
+.p-onglets button[aria-selected="true"]{background:var(--p-texte);color:var(--p-fond)}
+.p-corps{flex:1;overflow:auto;padding:1rem;overscroll-behavior:contain}
+.p-corps p{margin:1rem 0 .5rem}
+.p-corps p:first-child{margin-top:0}
+.p-champ{display:grid;gap:.25rem;margin-bottom:.8rem}
+.p-champ label{font-weight:600}
+.p-champ input,.p-champ textarea{width:100%;font:inherit;font-size:1rem;padding:.55rem .65rem;border:1px solid var(--p-trait);border-radius:4px;background:var(--p-fond);color:var(--p-texte)}
+.p-champ input[type="color"]{height:2.75rem;padding:.2rem}
+.p-btn{display:inline-flex;align-items:center;gap:.4rem;min-height:2.5rem;padding:.45rem .9rem;border:1px solid var(--p-trait);border-radius:4px;background:var(--p-doux);color:var(--p-texte);font:inherit;cursor:pointer}
+.p-fort{background:var(--p-texte);color:var(--p-fond);border-color:var(--p-texte)}
+.p-lien{border:0;background:none;color:var(--p-texte);text-decoration:underline;padding:.5rem 0;font:inherit;cursor:pointer}
+.p-bloc{border:1px solid var(--p-trait);border-radius:4px;margin:0 0 .9rem;padding:.75rem}
+.p-bloc legend{font-weight:700;padding:0 .3rem}
+.p-photo{display:flex;gap:.75rem;align-items:center;margin-bottom:.9rem}
+.p-photo img{width:5rem;height:5rem;object-fit:cover;border-radius:4px;background:var(--p-doux);flex:none}
+.p-photo span{display:block;font-weight:600;margin-bottom:.3rem}
+.p-photo input{max-width:100%;font-size:.85rem}
+.p-palettes{display:flex;flex-wrap:wrap;gap:.4rem}
+.p-pastille{width:1.1rem;height:1.1rem;border-radius:50%;border:3px solid}
+.p-case{display:flex;gap:.5rem;align-items:center;margin:.5rem 0 1rem}
+.p-case input{width:1.25rem;height:1.25rem}
+
+/* sur téléphone, le bouton des réglages va en haut à droite : il ne couvre plus les boutons du site */
+@media (max-width:30rem){.p-ouvrir{bottom:auto;top:.6rem}}

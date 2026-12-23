@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#171210">
+<title>Comptoir Léon, barbier à Tours</title>
+<meta name="description" content="Barbier à Tours : coupes, taille de barbe et rasage à l’ancienne.">
+<link rel="stylesheet" href="commun/base.css?v=2.0">
+<link rel="stylesheet" href="commun/panneau.css?v=2.0">
+<link rel="stylesheet" href="barbier/style.css?v=2.0">
+</head>
+<body>
+
+<header class="haut">
+  <div class="cadre">
+    <a class="marque" href="#accueil" data-t="nom">Comptoir Léon</a>
+    <nav aria-label="Menu principal">
+      <ul class="liens">
+        <li><a href="#prestations">La visite</a></li>
+        <li><a href="#miroirs">Les miroirs</a></li>
+        <li><a href="#equipe">L’équipe</a></li>
+        <li><a href="#infos">Horaires</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-fort" data-action="rdv" href="#infos">Prendre rendez-vous</a>
+  </div>
+</header>
+
+<main id="accueil">
+  <section class="film" data-film="barbier/film" data-jeux="d,m" aria-label="Une visite chez nous, en images">
+    <div class="film-scene">
+      <canvas class="film-toile" aria-hidden="true"></canvas>
+      <div class="plan plan-0 actif" data-plan="b0">
+        <picture class="plan-fixe"><source media="(max-aspect-ratio: 4/5)" srcset="barbier/film/b0-m-affiche.jpg"><img src="barbier/film/b0-d-affiche.jpg" alt="L’enseigne de barbier allumée dans la nuit"></picture>
+        <div class="plan-texte">
+          <h1 data-geant="0.25"><span>Comptoir</span><span> Léon</span></h1>
+          <p data-t="textes.heroPhrase">La coupe nette, à l’ancienne.</p>
+          <div class="actions">
+            <a class="btn btn-fort" data-action="rdv" href="#infos">Prendre rendez-vous</a>
+            <a class="btn" href="#prestations">Composer ma visite</a>
+          </div>
+          <p class="etat" data-etat></p>
+        </div>
+      </div>
+      <div class="plan plan-1" data-plan="b1">
+        <picture class="plan-fixe"><source media="(max-aspect-ratio: 4/5)" srcset="barbier/film/b1-m-affiche.jpg"><img src="barbier/film/b1-d-affiche.jpg" alt="Le salon aux murs de briques et ses fauteuils" loading="lazy"></picture>
+        <div class="plan-texte">
+          <h2 data-t="textes.f1Titre">Poussez la porte</h2>
+          <p data-t="textes.f1Texte">Ici, on vous écoute avant de toucher à un seul cheveu.</p>
+        </div>
+      </div>
+      <div class="plan plan-2" data-plan="b2">
+        <picture class="plan-fixe"><source media="(max-aspect-ratio: 4/5)" srcset="barbier/film/b2-m-affiche.jpg"><img src="barbier/film/b2-d-affiche.jpg" alt="Un barbier taille la barbe d’un client" loading="lazy"></picture>
+        <div class="plan-texte">
+          <h2 data-t="textes.f2Titre">La barbe, avec soin</h2>
+          <p data-t="textes.f2Texte">Notre passion du métier se voit dans chaque contour.</p>
+        </div>
+      </div>
+      <div class="plan plan-3" data-plan="b3">
+        <picture class="plan-fixe"><source media="(max-aspect-ratio: 4/5)" srcset="barbier/film/b3-m-affiche.jpg"><img src="barbier/film/b3-d-affiche.jpg" alt="Un barbier coiffe un client" loading="lazy"></picture>
+        <div class="plan-texte">
+          <h2 data-t="textes.f3Titre">La coupe juste</h2>
+          <p data-t="textes.f3Texte">L’expérience d’une main sûre, et le goût du détail.</p>
+        </div>
+      </div>
+      <div class="plan plan-4" data-plan="b4">
+        <picture class="plan-fixe"><source media="(max-aspect-ratio: 4/5)" srcset="barbier/film/b4-m-affiche.jpg"><img src="barbier/film/b4-d-affiche.jpg" alt="Ciseaux et coupe-chou posés sur un tissu noir" loading="lazy"></picture>
+        <div class="plan-texte">
+          <h2 data-t="textes.f4Titre">Repartez net</h2>
+          <p data-t="textes.f4Texte">Et revenez quand vous voulez : votre fauteuil vous attend.</p>
+          <div class="actions"><a class="btn btn-fort" href="#prestations">Composer ma visite</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="prestations">
+    <div class="cadre">
+      <h2 class="titre-section reveal" data-t="textes.prestationsTitre">Composez votre visite</h2>
+      <p class="intro reveal" data-t="textes.prestationsTexte"></p>
+      <div class="composer-grille">
+        <div class="composer-cote">
+          <div class="composer-photo" data-carte-photo></div>
+          <div class="ticket">
+            <div data-ticket aria-live="polite"></div>
+            <div class="actions">
+              <a class="btn btn-fort" data-action="rdv" href="#infos">Appeler pour réserver</a>
+              <button type="button" class="btn" data-vider>Effacer</button>
+            </div>
+          </div>
+        </div>
+        <div class="composer-carte">
+          <div data-carte></div>
+          <p class="note demo-seul">Tarifs donnés à titre d’exemple.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="miroirs" data-si="galerie">
+    <div class="cadre">
+      <h2 class="titre-section reveal" data-t="textes.galerieTitre">Choisissez votre reflet</h2>
+      <p class="intro reveal">Touchez un miroir pour l’ouvrir.</p>
+      <div class="miroirs" data-miroirs></div>
+      <div class="suite">
+        <div class="fleches">
+          <button type="button" class="btn" data-glisser="-1" aria-label="Photos précédentes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" class="btn" data-glisser="1" aria-label="Photos suivantes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="ruban" data-ruban tabindex="0" aria-label="Autres réalisations"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="equipe" data-si="equipe">
+    <div class="cadre">
+      <h2 class="titre-section reveal" data-t="textes.equipeTitre">Derrière le fauteuil</h2>
+      <p class="intro reveal" data-t="textes.equipeTexte"></p>
+      <div class="equipe" data-equipe></div>
+    </div>
+  </section>
+
+  <section class="section" data-si="avis">
+    <div class="cadre">
+      <h2 class="titre-section reveal" data-t="textes.avisTitre">Ils en parlent</h2>
+      <p class="demo-exemple demo-seul">Avis d’exemple, à remplacer par ceux de vos clients.</p>
+      <div class="avis" data-avis></div>
+    </div>
+  </section>
+
+  <section class="section infos-section" id="infos">
+    <div class="cadre infos">
+      <div class="reveal">
+        <h2 class="titre-section" data-t="textes.infosTitre">Horaires</h2>
+        <p class="etat" data-etat></p>
+        <p class="conges" data-si="conges.actif"><span data-t="conges.texte"></span></p>
+        <table class="horaires"><tbody data-horaires></tbody></table>
+      </div>
+      <div class="reveal">
+        <h2 class="titre-section" data-t="textes.venirTitre">Passez nous voir</h2>
+        <address class="adresse"><span data-t="contact.adresse"></span><br><span data-t="contact.cp"></span> <span data-t="ville"></span></address>
+        <p class="coord" data-si="contact.tel"><span data-t="contact.tel"></span></p>
+        <div class="actions">
+          <a class="btn btn-fort" data-action="rdv" href="#infos">Prendre rendez-vous</a>
+          <a class="btn" data-action="itineraire" href="#infos">Itinéraire</a>
+          <a class="btn" data-action="instagram" href="#infos" hidden>Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pied">
+  <div class="cadre">
+    <p class="pied-nom" data-geant="0.24" aria-hidden="true"></p>
+    <div class="pied-ligne">
+      <span class="ligne-copie">© 2026 <span data-t="nom">Comptoir Léon</span></span>
+      <span class="demo-seul">Site de démonstration : commerce fictif</span>
+      <button type="button" class="lien-nu" data-mentions>Mentions légales</button>
+    </div>
+  </div>
+</footer>
+
+<nav class="barre-bas" aria-label="Actions rapides">
+  <a class="btn btn-fort" data-action="appel" href="#infos">Appeler</a>
+  <a class="btn" href="#prestations">Composer</a>
+  <a class="btn" data-action="itineraire" href="#infos">Itinéraire</a>
+</nav>
+
+<dialog class="mentions" aria-labelledby="titre-mentions">
+  <h2 id="titre-mentions">Mentions légales</h2>
+  <p><strong data-t="nom"></strong>, <span data-t="contact.adresse"></span>, <span data-t="contact.cp"></span> <span data-t="ville"></span></p>
+  <p data-si="mentions.editeur">Éditeur : <span data-t="mentions.editeur"></span></p>
+  <p data-si="mentions.siret">SIRET : <span data-t="mentions.siret"></span></p>
+  <p data-si="mentions.hebergeur">Hébergeur : <span data-t="mentions.hebergeur"></span></p>
+  <p>Ce site ne dépose aucun cookie de suivi.</p>
+  <p class="demo-seul">Démonstration : commerce, personnes, avis et tarifs fictifs. Vidéos et photos d’illustration : Pexels.</p>
+  <form method="dialog"><button class="btn">Fermer</button></form>
+</dialog>
+
+<script src="barbier/donnees.js?v=2.0"></script>
+<script src="commun/moteur.js?v=2.0"></script>
+<script src="commun/panneau.js?v=2.0"></script>
+<script src="commun/pages.js?v=2.0"></script>
+<script src="commun/film.js?v=2.0"></script>
+</body>
+</html>

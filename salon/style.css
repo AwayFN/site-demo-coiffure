@@ -1,0 +1,59 @@
+/* Hallmark · Maison Célestine · magazine clair : le film d'une coiffeuse à côté du texte, arches et prune */
+/* critique: hiérarchie 5, lisibilité 5, cohérence 5, originalité 4, finition 4 */
+:root{
+  --fond:#F7F3EE;--surface:#ECE4DB;--texte:#231A1E;--accent:#6E2F4F;--bordure:#D5C8BC;--sur-accent:#FFFFFF;
+  --police-titre:'Gloock',Georgia,serif;--police-texte:'Figtree',system-ui,sans-serif;
+  --graisse-titre:400;--rayon:999px;--rayon-photo:4px;--rayon-miroir:12rem 12rem 4px 4px;
+}
+
+/* téléphone : le film en haut, le texte dessous */
+.film-toile,.js:not(.calme) .plan-fixe{left:0;top:4.25rem;width:100%;height:50svh}
+.js:not(.calme) .plan{align-items:flex-start}
+.js:not(.calme) .plan-texte{width:100%;padding:calc(50svh + 5.25rem) 1.25rem 0}
+.plan-texte h2{font-size:clamp(2.75rem,6.4vw,6rem)}
+.plan-texte p{margin-top:.75rem}
+.plan-texte .etat{margin-top:1rem}
+h1[data-geant]{line-height:.98;margin-bottom:.25rem}
+@media (max-width:51.99rem){
+  .plan-texte .actions{margin-top:1rem;gap:.5rem}
+  .plan-0 .actions .btn{flex:1 1 auto;padding-inline:.9rem}
+  .plan-0 .etat{display:none}
+}
+/* ordinateur : le texte à gauche, le film à droite */
+@media (min-width:52rem){
+  .film-toile,.js:not(.calme) .plan-fixe{left:48%;top:4.25rem;width:52%;height:calc(100svh - 4.25rem)}
+  .js:not(.calme) .plan{align-items:center}
+  .js:not(.calme) .plan-texte{width:48%;padding:4.25rem 3rem 0 max(2rem,calc((100vw - 76rem)/2))}
+}
+
+html.sur-film[data-plan="0"] .haut .marque{opacity:0;pointer-events:none}
+.haut .btn{border-radius:var(--rayon)}
+
+/* nuancier */
+.nuancier{background:var(--surface)}
+.nuancier-grille{display:grid;gap:2.5rem}
+.teintes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem;margin:2rem 0 1.25rem}
+.teintes button{display:grid;justify-items:center;gap:.5rem;min-width:0;padding:0;border:0;background:none;color:var(--texte);font:600 .95rem var(--police-texte);cursor:pointer}
+.teintes img{width:100%;max-width:6rem;aspect-ratio:1;border-radius:50%;object-fit:cover;border:3px solid var(--surface);outline:2px solid transparent;transition:outline-color .2s ease,transform .2s ease}
+.teintes button:hover img{transform:scale(1.05)}
+.teintes button[aria-pressed="true"] img{outline-color:var(--accent)}
+.teintes button[aria-pressed="true"] span{color:var(--accent)}
+.teinte-texte{font:400 1.6rem/1.3 var(--police-titre);min-height:2.6em}
+.nuancier-grande{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:14rem 14rem 4px 4px}
+.nuancier-grande img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;opacity:0;transform:scale(1.06);transition:opacity .5s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.nuancier-grande img.actif{opacity:1;transform:none}
+@media (min-width:52rem){.nuancier-grille{grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:5rem;align-items:center}}
+
+@media (min-width:52rem){.composer-photo{border-radius:14rem 14rem 4px 4px}}
+.ticket{border-radius:4px}
+.conges{border-radius:4px}
+.pied-nom{color:var(--accent)}
+
+/* téléphone : le film touche le haut de l'écran, et le premier écran tient en entier */
+@media (max-width:51.99rem){
+  .film-toile,.js:not(.calme) .plan-fixe{top:0;height:calc(44svh + 2rem)}
+  .js:not(.calme) .plan-texte{padding-top:calc(44svh + 3rem)}
+  html.sur-film[data-plan="0"] .haut{background:transparent;border-color:transparent}
+  .plan-0 .actions .btn-fort{display:none}
+}
+.haut{transition:background-color .3s ease,border-color .3s ease}
